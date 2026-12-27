@@ -1,3 +1,5 @@
+![Car Game project banner](docs/assets/banner.svg)
+
 # 🚗 Car Game
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/Car_Game?style=for-the-badge&color=brightgreen)
