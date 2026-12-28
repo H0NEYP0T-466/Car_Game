@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Car Game</title><desc id="desc">A stylized racing car slips between two vehicles on a sweeping sunset road, inspired by the console traffic-dodging game.</desc>
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1d213a"/><stop offset=".54" stop-color="#725471"/><stop offset="1" stop-color="#f6a66f"/></linearGradient>
-<linearGradient id="road" x2="0" y2="1"><stop stop-color="#575565"/><stop offset="1" stop-color="#1d2333"/></linearGradient>
-<linearGradient id="paint" x2=".2" y2="1"><stop stop-color="#d5fbff"/><stop offset=".22" stop-color="#8ae0ef"/><stop offset=".6" stop-color="#3e9db8"/><stop offset="1" stop-color="#15546e"/></linearGradient>
-<linearGradient id="red" x2="0" y2="1"><stop stop-color="#ffba91"/><stop offset="1" stop-color="#bd4b4f"/></linearGradient>
-<linearGradient id="fade"><stop stop-color="#181e32"/><stop offset=".75" stop-color="#181e32" stop-opacity=".95"/><stop offset="1" stop-color="#181e32" stop-opacity="0"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="18" fill="url(#sky)"/><circle cx="950" cy="97" r="58" fill="#ffd098" opacity=".93"/><path d="M0 169L130 109 248 153 410 95 550 158 690 104 800 161 900 132 1020 165 1200 94V320H0Z" fill="#534b62"/><path d="M0 200L160 165 275 198 467 168 660 209 836 167 967 201 1200 149V320H0Z" fill="#30394c"/>
-<path d="M850 137Q685 205 492 320H1200Q1112 240 891 153Z" fill="url(#road)" stroke="#d88e5d" stroke-width="6"/>
-<path d="M870 149Q850 195 792 239L695 320" fill="none" stroke="#f5e9c8" stroke-width="5" stroke-dasharray="24 17"/><path d="M903 167Q999 213 1113 320" fill="none" stroke="#f5e9c8" stroke-width="5" stroke-dasharray="24 17"/>
-<g transform="translate(886 181) rotate(-11) scale(.58)"><ellipse cy="44" rx="60" ry="16" fill="#151724" opacity=".5"/><path d="M-53 26L-48-10-26-42H29L52-9 58 26 43 43H-43Z" fill="#dca75d" stroke="#493737" stroke-width="3"/><path d="M-24-32H24L36-13H-35Z" fill="#263549"/><path d="M-42 22H-26M27 22H43" stroke="#f9d79b" stroke-width="7"/></g>
-<g transform="translate(1058 251) rotate(18) scale(.78)"><ellipse cx="0" cy="47" rx="72" ry="18" fill="#161a28" opacity=".63"/><path d="M-63 24L-61-10-34-45H33L62-9 65 27 50 47H-48Z" fill="url(#red)" stroke="#4c2c40" stroke-width="3"/><path d="M-31-36H29L47-10H-47Z" fill="#2d3a50"/><path d="M-60 25H-34M34 25H60" stroke="#ffc6a1" stroke-width="8"/><rect x="-53" y="44" width="106" height="7" rx="2" fill="#313140"/></g>
-<g transform="translate(784 257) rotate(-18)"><ellipse cx="2" cy="49" rx="88" ry="23" fill="#101929" opacity=".6"/><path d="M-70 20L-63-12-38-56H38L65-13 72 20 57 51H-57Z" fill="url(#paint)" stroke="#16374a" stroke-width="3"/><path d="M-34-48H34L51-16H-51Z" fill="#20394f" stroke="#c5ebf1" stroke-width="2"/><path d="M-24-48L-7-48-29-16H-43Z" fill="#84c6d8" opacity=".6"/><path d="M-63 15L-36 7 36 7 64 15" stroke="#e0ffff" stroke-opacity=".6" fill="none" stroke-width="3"/><path d="M-62 32H-34M34 32H62" stroke="#ff976e" stroke-width="8"/><path d="M-53 46H52" stroke="#193a50" stroke-width="8"/></g>
-<g stroke="#f8d4ac" stroke-width="3" opacity=".6"><path d="M1010 119l91-38M1047 128l107-34M1130 116l57-19"/></g>
-<path d="M0 0H560L654 320H0Z" fill="url(#fade)"/>
-<g font-family="Arial,sans-serif" font-style="italic" font-weight="900" letter-spacing="-3"><text x="62" y="137" font-size="104" fill="#fff0dc">CAR</text><text x="62" y="235" font-size="104" fill="#ffaf77">GAME</text></g><text x="68" y="275" font-family="Arial,sans-serif" font-size="25" fill="#e9dde0">Dodge traffic. Chase your score.</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" role="img">
+<title>Car Game</title><desc>A yellow car dodges two oncoming red cars in a C++ console racer.</desc>
+<defs><g id="car">
+<path fill="#090b17" d="M-40-34h80v23h-80zM-40 13h80v23h-80z"/>
+<path d="M-30-46h60v92h-60zM-22-54h44v102h-44z"/>
+<path fill="#192033" d="M-22-21h44v16h-44zM-21 22h42v10h-42z"/>
+<path fill="#fff" d="M-26-45h13v8h-13zM13-45h13v8H13z"/>
+</g></defs>
+<path fill="#151729" d="M0 0h1200v300H0z"/>
+<g font-family="monospace" font-weight="bold">
+<text x="48" y="141" font-size="100" fill="#ffdc51">Car Game</text>
+<text x="54" y="215" font-size="34" fill="#fff">[A] Left   [D] Right</text>
+</g>
+<path fill="#37394a" d="M635 0h480v300H635z"/>
+<path stroke="white" stroke-width="7" stroke-dasharray="32 26" d="M795 0v300M955 0v300"/>
+<path stroke="#ffdc51" stroke-width="16" stroke-dasharray="26 14" d="M635 0v300M1115 0v300"/>
+<use xlink:href="#car" transform="translate(715 84) rotate(180)" fill="#ff6165"/>
+<use xlink:href="#car" transform="translate(1035 137) rotate(180)" fill="#ff6165"/>
+<use xlink:href="#car" transform="translate(875 225)" fill="#ffdc51"/>
 </svg>
